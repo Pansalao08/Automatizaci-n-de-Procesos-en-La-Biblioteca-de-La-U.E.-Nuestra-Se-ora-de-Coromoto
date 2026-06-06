@@ -26,7 +26,7 @@ El sistema registrará a los usuarios autorizados (estudiantes, profesores, pers
 
 4-) Consultas y Búsquedas Rápidas:
 
-El software permitirá a los administradores buscar libros de forma inmediata mediante filtros clave: por Título, por Autor o mediante el escaneo/ingreso de su Código Único, eliminando la búsqueda manual en ficheros físicos.
+El software permitirá a los administradores buscar libros de forma inmediata mediante filtros clave: por Título, por Autor o mediante el escaneo/ingreso de su Código Único, eliminando la búsqueda manual en ficheros físicos
 
 ---
 *Proyecto de Programación - Base de Datos para Gestión Bibliotecaria.*
