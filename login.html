@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Biblioteca - Colegio Coromoto</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f4; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .contenedor { background: white; padding: 30px; border-radius: 8px; box-shadow: 0px 0px 10px rgba(0,0,0,0.1); width: 320px; }
+        h2 { text-align: center; color: #333; margin-top: 0; }
+        .campo { margin-bottom: 12px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; font-size: 14px; }
+        input, select { width: 93%; padding: 8px; border: 1px solid #ccc; border-radius: 4px; }
+        select { width: 100%; }
+        button { width: 100%; padding: 10px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; margin-top: 10px; }
+        button:hover { background-color: #0056b3; }
+        .cambio-formulario { text-align: center; margin-top: 15px; font-size: 13px; }
+        .cambio-formulario a { color: #007bff; text-decoration: none; cursor: pointer; font-weight: bold; }
+        #mensaje { font-weight: bold; text-align: center; margin-top: 15px; }
+        .oculto { display: none; }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor">
+        <div id="seccion-login">
+            <h2>Iniciar Sesión</h2>
+            <form id="form-login">
+                <div class="campo">
+                    <label>Correo Electrónico:</label>
+                    <input type="email" id="login-correo" required placeholder="nombre@correo.com">
+                </div>
+                <div class="campo">
+                    <label>Contraseña:</label>
+                    <input type="password" id="login-clave" required placeholder="Tu contraseña">
+                </div>
+                <button type="submit">Ingresar</button>
+            </form>
+            <div class="cambio-formulario">
+                ¿No tienes cuenta? <a onclick="mostrarRegistro()">Regístrate aquí</a>
+            </div>
+        </div>
+
+        <div id="seccion-registro" class="oculto">
+            <h2>Registro de Usuario</h2>
+            <form id="form-registro">
+                <div class="campo">
+                    <label>Nombre Completo:</label>
+                    <input type="text" id="reg-nombre" required placeholder="Ej. Juan Pérez">
+                </div>
+                <div class="campo">
+                    <label>Correo Electrónico:</label>
+                    <input type="email" id="reg-correo" required placeholder="estudiante@coromoto.edu">
+                </div>
+                <div class="campo">
+                    <label>Contraseña:</label>
+                    <input type="password" id="reg-clave" required placeholder="Crea una contraseña">
+                </div>
+                <div class="campo">
+                    <label>Tipo de Usuario (Rol):</label>
+                    <select id="reg-rol">
+                        <option value="Estudiante">Estudiante</option>
+                        <option value="Bibliotecaria">Bibliotecaria</option>
+                    </select>
+                </div>
+                <button type="submit">Crear Cuenta</button>
+            </form>
+            <div class="cambio-formulario">
+                ¿Ya tienes cuenta? <a onclick="mostrarLogin()">Inicia sesión</a>
+            </div>
+        </div>
+
+        <p id="mensaje"></p>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>
